@@ -1,0 +1,1 @@
+{"name":"Solar Gold","version":"1.0","author":"Vince Society","colors":{"primary":"light_yellow","secondary":"yellow","accent":"white"},"prompt":{"style":"classic","format":"{branding} [{user}@{host}] {path}"},"ascii":"society_banner","effects":["glow"],"banner":"Solar Gold Runtime"}

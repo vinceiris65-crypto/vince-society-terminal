@@ -1,0 +1,1 @@
+{"name":"Red Alert","version":"1.0","author":"Vince Society","colors":{"primary":"red","secondary":"yellow","accent":"light_red"},"prompt":{"style":"cyber","format":"{branding}-[{user}@{host}]-[{path}]"},"ascii":"society_banner","effects":["typing_animation"],"banner":"Red Alert Console"}

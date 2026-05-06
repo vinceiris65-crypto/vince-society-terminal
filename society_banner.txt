@@ -1,0 +1,2 @@
+VINCE SOCIETY TERMINAL SYSTEM
+Identity-driven shell environment initialized.

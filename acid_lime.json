@@ -1,0 +1,1 @@
+{"name":"Acid Lime","version":"1.0","author":"Vince Society","colors":{"primary":"light_green","secondary":"yellow","accent":"light_yellow"},"prompt":{"style":"cyber","format":"{branding}-[{user}@{host}]-[{path}]"},"ascii":"matrix_logo","effects":["typing_animation"],"banner":"Acid Lime Runtime"}

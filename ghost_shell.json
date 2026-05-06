@@ -1,0 +1,1 @@
+{"name":"Ghost Shell","version":"1.0","author":"Vince Society","colors":{"primary":"gray","secondary":"cyan","accent":"white"},"prompt":{"style":"minimal","format":"{branding}:{path}"},"ascii":"society_banner","effects":["scan_effect"],"banner":"Ghost Shell Online"}

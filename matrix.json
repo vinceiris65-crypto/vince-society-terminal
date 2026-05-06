@@ -1,0 +1,1 @@
+{"name":"Matrix","version":"1.0","author":"Vince Society","colors":{"primary":"green","secondary":"gray","accent":"light_green"},"prompt":{"style":"cyber","format":"{branding}-[{user}@{host}]-[{path}]"},"ascii":"matrix_logo","effects":["typing_animation","scan_effect"],"banner":"Vince Society Matrix Link"}

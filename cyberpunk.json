@@ -1,0 +1,1 @@
+{"name":"Cyberpunk Neon","version":"1.0","author":"Vince Society","colors":{"primary":"magenta","secondary":"cyan","accent":"light_yellow"},"prompt":{"style":"cyber","format":"{branding}-[{user}@{host}]-[{path}]"},"ascii":"vince_logo","effects":["glow"],"banner":"Neon Grid Online"}

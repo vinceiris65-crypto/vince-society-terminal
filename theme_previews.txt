@@ -1,0 +1,1 @@
+Theme previews are rendered dynamically by launcher.py --preview THEME.

@@ -1,0 +1,11 @@
+{
+  "typing_animation": {
+    "description": "Prints characters with a short delay."
+  },
+  "scan_effect": {
+    "description": "Reserved effect hook for future terminal sweep animation."
+  },
+  "glow": {
+    "description": "Reserved effect hook for high-contrast accent output."
+  }
+}

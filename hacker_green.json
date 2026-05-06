@@ -1,0 +1,1 @@
+{"name":"Hacker Green","version":"1.0","author":"Vince Society","colors":{"primary":"light_green","secondary":"green","accent":"white"},"prompt":{"style":"cyber","format":"{branding}-[{user}@{host}]-[{path}]"},"ascii":"matrix_logo","effects":["scan_effect"],"banner":"Greenline Access Ready"}

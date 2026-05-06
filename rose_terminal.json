@@ -1,0 +1,1 @@
+{"name":"Rose Terminal","version":"1.0","author":"Vince Society","colors":{"primary":"light_red","secondary":"white","accent":"light_magenta"},"prompt":{"style":"minimal","format":"{branding}:{path}"},"ascii":"vince_logo","effects":["glow"],"banner":"Rose Terminal"}

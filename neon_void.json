@@ -1,0 +1,1 @@
+{"name":"Neon Void","version":"1.0","author":"Vince Society","colors":{"primary":"light_magenta","secondary":"gray","accent":"light_cyan"},"prompt":{"style":"cyber","format":"{branding}-[{user}@{host}]-[{path}]"},"ascii":"vince_logo","effects":["glow"],"banner":"Void Channel Active"}

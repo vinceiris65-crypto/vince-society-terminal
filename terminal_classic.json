@@ -1,0 +1,1 @@
+{"name":"Terminal Classic","version":"1.0","author":"Vince Society","colors":{"primary":"white","secondary":"black","accent":"green"},"prompt":{"style":"classic","format":"{branding} [{user}@{host} {path}]"},"ascii":"society_banner","effects":[],"banner":"Classic Terminal Ready"}

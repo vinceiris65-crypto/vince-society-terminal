@@ -1,0 +1,8 @@
+{
+  "active_theme": "matrix",
+  "auto_start_dashboard": true,
+  "animations": true,
+  "branding": "Vince Society",
+  "custom_prompt": true,
+  "prompt_format": "{branding}-[{user}@{host}]-[{path}]"
+}

@@ -1,0 +1,1 @@
+{"name":"Deep Ocean","version":"1.0","author":"Vince Society","colors":{"primary":"cyan","secondary":"blue","accent":"light_cyan"},"prompt":{"style":"cyber","format":"{branding}-[{user}@{host}]-[{path}]"},"ascii":"vince_logo","effects":["scan_effect"],"banner":"Deep Ocean Terminal"}
